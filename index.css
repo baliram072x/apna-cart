@@ -1,0 +1,167 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Goldman:wght@400;700&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fff;
+  color: #333;
+}
+
+/* 🔷 Top Navigation Bar */
+
+
+.navigation-bar {
+  width: 100%;
+  padding: 16px 24px;
+  background: linear-gradient(
+    to bottom,
+    rgba(156, 12, 166, 0.15),  /* 👈 Signature color shadow at top */
+    rgba(255, 255, 255, 0.95)  /* 👈 Fades into navbar base color */
+  );
+  backdrop-filter: blur(4px); /* Optional: adds glassy feel */
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+/* Flex container for logo and search */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Logo styling */
+.shop-name {
+  font-size: 28px;
+  font-weight: bold;
+  color: #9c0ca6;
+  font-family: "Libertinus Sans", sans-serif;
+}
+
+/* 🔍 Search Form */
+.search-form {
+  display: flex;
+  gap: 10px;
+  flex: 1;
+  max-width: 1000px;
+}
+
+.search-form input[type="search"] {
+  flex: 1;
+  padding: 10px 14px;
+  font-size: 16px;
+  border: 2px solid #ca72f3;
+  border-radius: 4px;
+}
+
+/* Icon buttons container */
+.icon-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+/* Each icon block */
+.icon-buttons a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Icon image */
+.icon-buttons a img {
+  width: 28px;
+  height: 28px;
+  margin-bottom: 4px;
+  transition: transform 0.2s ease;
+}
+
+/* Hover effect */
+.icon-buttons a:hover img {
+  transform: scale(1.1);
+}
+
+.icon-buttons a:hover span {
+  color: #9e2cf0;
+}
+
+/* 🟨 Category Navigation Section */
+.category-bar {
+  width: 100%;
+  background-color: #f9f9f9;
+  padding: 12px 20px;
+  border-bottom: 1px solid #cd35ef;
+}
+
+/* Navigation buttons */
+.nav-btns ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.nav-btns ul li a {
+  text-decoration: none;
+  font-weight: 600;
+  color: #333;
+  padding: 8px 14px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-btns ul li a:hover {
+  background-color: #e0e0e0;
+  color: #b22eef;
+}
+
+/* 📱 Responsive tweaks */
+@media (max-width: 600px) {
+  .top-bar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .search-form {
+    width: 100%;
+  }
+
+  .nav-btns ul {
+    justify-content: flex-start;
+    gap: 10px;
+  }
+
+  .nav-btns ul li a {
+    padding: 6px 10px;
+    font-size: 14px;
+  }
+}
+
+/* Icon buttons container */
+.icon-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+/* Each icon block */
+.icon-buttons a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+  font-weight: 500;
+}
